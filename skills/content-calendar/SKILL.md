@@ -32,7 +32,5 @@ window, a verification — never in someone's memory.
 
 ---
 
-Free skill from Akit. Want the full prompt set and identity-lock templates?
-[Cantonese AI Creator Kit — US$2.99](https://www.creem.io/product/prod_e0ngzsENacv6OwUjf5PyW) ·
-[AI Portrait Consistency Skill — US$2.99](https://www.creem.io/product/prod_7cSm36tGRDNhXA7YKy9IWr) ·
+Free and open-source skill from Akit — use it, adapt it, share it. Most skills should be free; we only charge where a packaged, practical product genuinely saves you work.
 All links: [linktr.ee/akitreads](https://linktr.ee/akitreads)
