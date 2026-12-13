@@ -57,3 +57,19 @@ def test_word_count_empty():
 def test_word_count_limit_and_speaking():
     assert check_limit("x" * 1001, 1000) and check_limit("x" * 1000, 1000) == []
     assert 55 < speaking_seconds("字" * 260) < 65
+from srt_shift import parse_ts, format_ts, shift_srt
+def test_srt_shift_roundtrip():
+    assert parse_ts("01:02:03,456") == 3723.456
+    assert format_ts(3723.456) == "01:02:03,456"
+    assert format_ts(0) == "00:00:00,000"
+def test_srt_shift_later_and_earlier():
+    srt = "1\n00:00:01,000 --> 00:00:03,500\nHello\n"
+    out, clamped = shift_srt(srt, 1.5)
+    assert "00:00:02,500 --> 00:00:05,000" in out and clamped == 0
+    out, clamped = shift_srt(srt, -0.5)
+    assert "00:00:00,500 --> 00:00:03,000" in out and clamped == 0
+def test_srt_shift_clamps_negative():
+    srt = "1\n00:00:00,200 --> 00:00:01,000\nHi\n"
+    out, clamped = shift_srt(srt, -1.0)
+    assert "00:00:00,000 --> 00:00:00,000" in out and clamped == 1
+    assert "Hi" in out  # body text untouched
