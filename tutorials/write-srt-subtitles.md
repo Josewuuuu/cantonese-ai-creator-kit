@@ -58,7 +58,4 @@ python3 tools/subtitle_timing_checker.py subtitles.en.srt
 
 ---
 
-Free tutorial from Akit. Want the full prompt set and identity-lock templates?
-[Cantonese AI Creator Kit — US$2.99](https://www.creem.io/product/prod_e0ngzsENacv6OwUjf5PyW) ·
-[AI Portrait Consistency Skill — US$2.99](https://www.creem.io/product/prod_7cSm36tGRDNhXA7YKy9IWr) ·
-All links: [linktr.ee/akitreads](https://linktr.ee/akitreads)
+Free tutorial from Akit — no paywall on the basics. More free tutorials, prompts and open-source skills: [linktr.ee/akitreads](https://linktr.ee/akitreads)
