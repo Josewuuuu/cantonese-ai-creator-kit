@@ -46,3 +46,14 @@ def test_contact_sheet_draws():
         make_sheet(images, out, cols=2, thumb=64, gap=4)
         with Image.open(out) as sheet:
             assert sheet.size == sheet_size(3, 2, 64, 64, 4) == (140, 140)
+from word_count import count, speaking_seconds, check_limit
+def test_word_count_mixed():
+    c = count("Hello world 你好世界\nSecond line")
+    assert c["words"] == 4 and c["cjk_chars"] == 4 and c["lines"] == 2
+    assert c["chars_no_space"] == c["chars"] - 4
+def test_word_count_empty():
+    assert count("") == {"chars": 0, "chars_no_space": 0, "words": 0, "cjk_chars": 0, "lines": 0}
+    assert speaking_seconds("") == 0
+def test_word_count_limit_and_speaking():
+    assert check_limit("x" * 1001, 1000) and check_limit("x" * 1000, 1000) == []
+    assert 55 < speaking_seconds("字" * 260) < 65
