@@ -33,3 +33,8 @@ Describe the deliverable shape: file name, sections, length. Show a tiny example
 
 - Failure mode 1 → how to spot it → how to fix it.
 - Failure mode 2 → same.
+
+---
+
+Free and open-source skill from Akit — use it, adapt it, share it. Most skills should be free; we only charge where a packaged, practical product genuinely saves you work.
+All links: [linktr.ee/akitreads](https://linktr.ee/akitreads)
