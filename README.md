@@ -26,7 +26,7 @@ Use the same reference image for identity consistency in every prompt. Keep the 
 
 ## Get the full kit
 
-The full Cantonese AI Creator Kit is **US$9.9**.
+The full Cantonese AI Creator Kit is **US$2.99**.
 
 **[Buy the full kit](https://www.creem.io/product/prod_e0ngzsENacv6OwUjf5PyW)**
 
