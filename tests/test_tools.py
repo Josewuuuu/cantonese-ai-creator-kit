@@ -10,3 +10,13 @@ def test_srt_overlap():
 def test_compress_keeps_identity():
     out=compress("Same face and same hair. "+"Filler sentence here. "*100, limit=200)
     assert len(out)<=200 and "Same face" in out
+import os, tempfile
+from rename_series import plan_renames, apply_plan
+def test_rename_series():
+    with tempfile.TemporaryDirectory() as d:
+        for n in ["b.mp4","a.mp4","note.txt"]:
+            open(os.path.join(d,n),"w").close()
+        plan=plan_renames(d,"book","mp4",start=7,pad=2)
+        assert [os.path.basename(n) for _,n in plan]==["book07.mp4","book08.mp4"]
+        assert apply_plan(plan)==2
+        assert sorted(os.listdir(d))==["book07.mp4","book08.mp4","note.txt"]
