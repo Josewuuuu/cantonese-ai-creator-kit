@@ -24,15 +24,57 @@ Use the same reference image for identity consistency in every prompt. Keep the 
 
 > Create a clean before-and-after board featuring the same person from the reference image in both panels. Keep the same face, the same hair colour and light eyebrows in both panels. Left panel labelled "Before", right panel labelled "After", matching camera angle and lighting, plain background, clear space for captions.
 
-More free samples: [prompts/free-sample-expanded.md](prompts/free-sample-expanded.md)
+## Free prompt samples｜免費提示詞
 
-## Free code tools
+- [Expanded portrait samples](prompts/free-sample-expanded.md)
+- [Office and cafe prompts｜辦公室同咖啡店](prompts/office-cafe-prompts.md)
+- [Reading corner prompts｜閱讀角](prompts/reading-corner-prompts.md)
+- [Book cover prompts｜書封](prompts/book-cover-prompts.md)
+- [Horror scene prompts｜原創靈異場景](prompts/horror-scene-prompts.md)
+- [AI short-video prompts｜短片提示詞](prompts/video-prompts-free-sample.md)
 
-- [Subtitle timing checker + prompt compressor](tools/README.md) — stdlib-only Python, with tests in `tests/`.
+## Free tutorials｜免費教學
 
-## Free skill
+### Web and links｜網頁同連結
 
-- [Book summary video workflow](skills/book-summary-video-workflow/SKILL.md) — original summary videos with timed images and verified subtitles.
+- [Build a Simple Webpage｜點樣做一個簡單網頁](tutorials/build-a-simple-webpage.md) — with [example page](tutorials/example-webpage/index.html)
+- [Free Website with GitHub Pages｜免費開網站](tutorials/github-pages-free-site.md)
+- [Link-in-Bio That Sells｜一頁連結點樣賣到嘢](tutorials/link-in-bio-that-sells.md)
+- [Threads Funnel Copy｜Threads 引流文案](tutorials/threads-funnel-copy.md)
+
+### Video and audio｜影片同聲音
+
+- [Prompt to Video｜由 Prompt 生短片](tutorials/prompt-to-video.md)
+- [Make Shorts from Long Videos｜長片剪 Shorts](tutorials/make-shorts-from-long-videos.md)
+- [FFmpeg Cheatsheet｜FFmpeg 速查](tutorials/ffmpeg-cheatsheet.md)
+- [Write SRT Subtitles｜寫 SRT 字幕](tutorials/write-srt-subtitles.md)
+- [Cantonese Voiceover Workflow｜廣東話旁白流程](tutorials/cantonese-voiceover-workflow.md)
+- [Thumbnail and Cover Specs｜封面圖規格](tutorials/thumbnail-and-cover-specs.md)
+- [YouTube New Channel Checklist｜新台開台清單](tutorials/youtube-new-channel-checklist.md)
+
+### Content and products｜內容同產品
+
+- [Book Summary Script Structure｜拆書劇本結構](tutorials/book-summary-script-structure.md)
+- [Pricing a Small Digital Product｜細數碼產品點定價](tutorials/digital-product-pricing.md)
+- [Free Creator Tools｜免費工具清單](tutorials/free-creator-tools.md)
+- [AI Disclosure Checklist｜AI 標示檢查清單](tutorials/ai-disclosure-checklist.md)
+- [Write Your First Skill｜點樣寫一個 Skill](tutorials/write-your-first-skill.md) — with [example skill](tutorials/example-skill/SKILL.md)
+
+## Free skills｜免費 Skills
+
+- [AI portrait consistency (public)](skills/ai-portrait-consistency-public/SKILL.md) — same face across every post
+- [Book summary video workflow](skills/book-summary-video-workflow/SKILL.md) — original summary videos with timed images and verified subtitles
+- [Horror story episode](skills/horror-story-episode/SKILL.md) — original Cantonese horror episode bundle
+- [Shorts from long video](skills/shorts-from-long-video/SKILL.md) — vertical cuts without cropping
+
+## Free code tools｜免費工具
+
+Stdlib-only Python, no install needed. Details: [tools/README.md](tools/README.md), tests in `tests/`.
+
+- [Subtitle timing checker](tools/subtitle_timing_checker.py) — overlaps, too-short cues, reading speed
+- [Prompt compressor](tools/prompt_compressor.py) — fit a prompt to a character budget, identity first
+- [Check links](tools/check_links.py) — verify links in your Markdown files
+- [Rename series](tools/rename_series.py) — batch-rename numbered series files
 
 ## Get the full kit
 
