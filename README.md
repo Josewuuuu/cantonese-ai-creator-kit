@@ -2,7 +2,7 @@
 
 Free AI portrait and short-video prompts, plus practical tutorials on making and editing videos, for Cantonese creators.
 
-**Prompts here are free.** Basic image and video prompts are free everywhere now, so we do not charge for them. What is worth paying for is the practical work: how to actually make a video, edit it, subtitle it, cover it and publish it. That is where our paid kit sits — templates and checklists, not prompts.
+**Prompts, tutorials and skills here are free.** Basic image and video prompts are free everywhere now, and most skills are open source, so we do not charge for them. We only charge where it is genuinely necessary: a packaged, practical product — templates and checklists that save real work making, editing, subtitling, covering and publishing a video — not basic prompts, skills or tutorials.
 
 ## What's inside the practical kit
 
@@ -74,7 +74,9 @@ Use the same reference image for identity consistency in every prompt. Keep the 
 - [Content Calendar｜內容日曆](tutorials/content-calendar.md)
 - [Selling a Digital Product with Creem｜Creem 賣數碼產品](tutorials/creem-digital-product.md)
 
-## Free skills｜免費 Skills
+## Free open-source skills｜免費開源 Skills
+
+Every skill in this repo is free and open source — use it, adapt it, share it. No price tag on skills here.
 
 - [AI portrait consistency (public)](skills/ai-portrait-consistency-public/SKILL.md) — same face across every post
 - [Book summary video workflow](skills/book-summary-video-workflow/SKILL.md) — original summary videos with timed images and verified subtitles
@@ -97,7 +99,7 @@ Stdlib-only Python, no install needed. Details: [tools/README.md](tools/README.m
 
 ## Get the practical kit
 
-The prompts above stay free. The Cantonese AI Creator Kit — positioning templates, video editing checklists and the identity-lock workflow — is **US$2.99**.
+The prompts, tutorials and skills above stay free. Only the packaged Cantonese AI Creator Kit — positioning templates, video editing checklists and the identity-lock workflow bundled to save you setup time — is **US$2.99**.
 
 **[Buy the practical kit](https://www.creem.io/product/prod_e0ngzsENacv6OwUjf5PyW)**
 
@@ -105,7 +107,7 @@ Purchase link: https://www.creem.io/product/prod_e0ngzsENacv6OwUjf5PyW
 
 ## More from Akit
 
-- **AI Portrait Consistency Skill — US$2.99**: identity-lock workflow, prompt templates and frame-by-frame verification checklist. https://www.creem.io/product/prod_7cSm36tGRDNhXA7YKy9IWr
+- **AI Portrait Consistency Skill (packaged) — US$2.99**: the public skill above is free and open source; the paid package only adds bundled prompt templates and the frame-by-frame verification checklist for convenience. https://www.creem.io/product/prod_7cSm36tGRDNhXA7YKy9IWr
 - **All links**: https://linktr.ee/akitreads
 - **Beacons**: https://beacons.ai/akitstory
 - **Akit Reads on YouTube** (English book summaries): https://www.youtube.com/@AkitReads
@@ -116,7 +118,7 @@ The prompts in this kit are designed to create AI-generated imagery. Label AI-ge
 
 ## Licence
 
-The free prompts, tutorials, skills and code tools in this repo may be used in your own creator projects. The paid kit is licensed for your own projects; you may not resell, redistribute, share or republish its templates or checklists, in whole or in part.
+The free prompts, tutorials, open-source skills and code tools in this repo may be used, adapted and shared in your own creator projects. The paid packaged kit is licensed for your own projects; you may not resell, redistribute, share or republish its templates or checklists, in whole or in part.
 
 ## No income guarantee
 
