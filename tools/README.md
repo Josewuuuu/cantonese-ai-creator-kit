@@ -29,3 +29,12 @@ Pillow (`pip install Pillow`).
 ```bash
 python3 tools/make_contact_sheet.py frames/ --cols 5 --out sheet.png
 ```
+
+## SRT shifter
+Shift every subtitle cue by a fixed offset when subs are uniformly
+early or late (e.g. after trimming an intro). Negative timestamps
+clamp to zero with a warning.
+
+```bash
+python3 tools/srt_shift.py subs.srt --by 1.5 -o subs-shifted.srt
+```
