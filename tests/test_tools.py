@@ -28,3 +28,21 @@ def test_check_links_ok():
 def test_check_links_placeholder():
     issues,_=check_links(["https://example.com/x","https://nodot/path"])
     assert any("placeholder" in i for i in issues) and any("bad host" in i for i in issues)
+from make_contact_sheet import collect_images, grid_layout, sheet_size, make_sheet
+def test_contact_sheet_layout():
+    assert grid_layout(0, 5) == (0, 0)
+    assert grid_layout(3, 5) == (3, 1)
+    assert grid_layout(21, 5) == (5, 5)
+    assert sheet_size(21, 5, 320, 320, 8) == (5*320+6*8, 5*320+6*8)
+def test_contact_sheet_draws():
+    from PIL import Image
+    with tempfile.TemporaryDirectory() as d:
+        for i, size in enumerate([(100, 50), (50, 100), (80, 80)]):
+            Image.new("RGB", size, (200, 100, 50)).save(os.path.join(d, f"{i}.png"))
+        open(os.path.join(d, "note.txt"), "w").close()
+        images = collect_images([d])
+        assert [p.name for p in images] == ["0.png", "1.png", "2.png"]
+        out = os.path.join(d, "sheet.png")
+        make_sheet(images, out, cols=2, thumb=64, gap=4)
+        with Image.open(out) as sheet:
+            assert sheet.size == sheet_size(3, 2, 64, 64, 4) == (140, 140)
