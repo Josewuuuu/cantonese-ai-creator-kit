@@ -28,3 +28,8 @@ description: Set up and maintain link-in-bio pages (Linktree, Beacons) that rout
 - New video or product: add one link, remove nothing unless it is dead.
 - Monthly: click every public link; fix redirects and stale prices.
 - Never delete the page to "start fresh" — the URL is in old posts.
+
+---
+
+Free and open-source skill from Akit — use it, adapt it, share it. Most skills should be free; we only charge where a packaged, practical product genuinely saves you work.
+All links: [linktr.ee/akitreads](https://linktr.ee/akitreads)
