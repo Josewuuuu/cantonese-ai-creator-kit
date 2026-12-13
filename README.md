@@ -1,14 +1,16 @@
 # Cantonese AI Creator Kit
 
-AI portrait prompts, image positioning templates and video editing checklists for Cantonese creators.
+Free AI portrait and short-video prompts, plus practical tutorials on making and editing videos, for Cantonese creators.
 
-## What's inside the full kit
+**Prompts here are free.** Basic image and video prompts are free everywhere now, so we do not charge for them. What is worth paying for is the practical work: how to actually make a video, edit it, subtitle it, cover it and publish it. That is where our paid kit sits — templates and checklists, not prompts.
 
-- **26 AI portrait prompts** for consistent creator portraits across different scenes and outfits
+## What's inside the practical kit
+
 - **Image positioning templates** to help plan composition, subject placement and text-safe areas
 - **Video editing checklists** for planning, cutting, captions, cover frames and final export checks
+- **Identity-lock workflow** to keep the same face across every post
 
-## Free sample: 3 prompts
+## Free prompts: start with these 3
 
 Use the same reference image for identity consistency in every prompt. Keep the same face, the same hair colour and light eyebrows in all three images.
 
@@ -93,11 +95,11 @@ Stdlib-only Python, no install needed. Details: [tools/README.md](tools/README.m
 - [Make contact sheet](tools/make_contact_sheet.py) — one sheet to eyeball a whole image set
 - [Word count](tools/word_count.py) — count words/characters for descriptions and prompts
 
-## Get the full kit
+## Get the practical kit
 
-The full Cantonese AI Creator Kit is **US$2.99**.
+The prompts above stay free. The Cantonese AI Creator Kit — positioning templates, video editing checklists and the identity-lock workflow — is **US$2.99**.
 
-**[Buy the full kit](https://www.creem.io/product/prod_e0ngzsENacv6OwUjf5PyW)**
+**[Buy the practical kit](https://www.creem.io/product/prod_e0ngzsENacv6OwUjf5PyW)**
 
 Purchase link: https://www.creem.io/product/prod_e0ngzsENacv6OwUjf5PyW
 
@@ -114,7 +116,7 @@ The prompts in this kit are designed to create AI-generated imagery. Label AI-ge
 
 ## Licence
 
-This kit is licensed for your own creator projects. You may not resell, redistribute, share or republish the kit, its prompts, templates or checklists, in whole or in part. The free code tools and skill in this repo may be used in your own projects.
+The free prompts, tutorials, skills and code tools in this repo may be used in your own creator projects. The paid kit is licensed for your own projects; you may not resell, redistribute, share or republish its templates or checklists, in whole or in part.
 
 ## No income guarantee
 
