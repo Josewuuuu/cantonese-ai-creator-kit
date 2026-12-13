@@ -11,4 +11,7 @@ Same identity rule for every prompt: use one reference image, keep the same face
 ## 6. Reading corner
 > Cosy reading-corner portrait of the same person from the reference image, same face and hair colour, light eyebrows, holding a closed book, warm lamp light, calm expression, horizontal composition.
 
-Full kit (26 prompts + templates + checklists): US$2.99 — https://www.creem.io/product/prod_e0ngzsENacv6OwUjf5PyW
+---
+
+Free prompts from Akit — use them in your own projects. For the practical side (making videos, editing, subtitles, covers), see the free tutorials in this repo: [../tutorials/prompt-to-video.md](../tutorials/prompt-to-video.md) · [../tutorials/make-shorts-from-long-videos.md](../tutorials/make-shorts-from-long-videos.md)
+All links: [linktr.ee/akitreads](https://linktr.ee/akitreads)

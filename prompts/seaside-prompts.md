@@ -60,7 +60,5 @@ smile, no microphone, no hair tie on wrist, photorealistic.
 
 ---
 
-Free tutorial from Akit. Want the full prompt set and identity-lock templates?
-[Cantonese AI Creator Kit — US$2.99](https://www.creem.io/product/prod_e0ngzsENacv6OwUjf5PyW) ·
-[AI Portrait Consistency Skill — US$2.99](https://www.creem.io/product/prod_7cSm36tGRDNhXA7YKy9IWr) ·
+Free prompts from Akit — use them in your own projects. For the practical side (making videos, editing, subtitles, covers), see the free tutorials in this repo: [../tutorials/prompt-to-video.md](../tutorials/prompt-to-video.md) · [../tutorials/make-shorts-from-long-videos.md](../tutorials/make-shorts-from-long-videos.md)
 All links: [linktr.ee/akitreads](https://linktr.ee/akitreads)
