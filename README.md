@@ -32,6 +32,10 @@ Use the same reference image for identity consistency in every prompt. Keep the 
 - [Book cover prompts｜書封](prompts/book-cover-prompts.md)
 - [Horror scene prompts｜原創靈異場景](prompts/horror-scene-prompts.md)
 - [AI short-video prompts｜短片提示詞](prompts/video-prompts-free-sample.md)
+- [Street night prompts｜街頭夜景](prompts/street-night-prompts.md)
+- [Seaside prompts｜海邊](prompts/seaside-prompts.md)
+- [Home prompts｜屋企日常](prompts/home-prompts.md)
+- [Travel prompts｜旅行](prompts/travel-prompts.md)
 
 ## Free tutorials｜免費教學
 
@@ -41,6 +45,8 @@ Use the same reference image for identity consistency in every prompt. Keep the 
 - [Free Website with GitHub Pages｜免費開網站](tutorials/github-pages-free-site.md)
 - [Link-in-Bio That Sells｜一頁連結點樣賣到嘢](tutorials/link-in-bio-that-sells.md)
 - [Threads Funnel Copy｜Threads 引流文案](tutorials/threads-funnel-copy.md)
+- [Beacons Link Page｜Beacons 連結頁](tutorials/beacons-link-page.md)
+- [Behance Portfolio｜Behance 作品集](tutorials/behance-portfolio.md)
 
 ### Video and audio｜影片同聲音
 
@@ -51,6 +57,10 @@ Use the same reference image for identity consistency in every prompt. Keep the 
 - [Cantonese Voiceover Workflow｜廣東話旁白流程](tutorials/cantonese-voiceover-workflow.md)
 - [Thumbnail and Cover Specs｜封面圖規格](tutorials/thumbnail-and-cover-specs.md)
 - [YouTube New Channel Checklist｜新台開台清單](tutorials/youtube-new-channel-checklist.md)
+- [Playlist and Series｜播放清單同系列](tutorials/playlist-and-series.md)
+- [Analytics in Your First Week｜第一個星期點睇數據](tutorials/analytics-first-week.md)
+- [Verify Before Publish｜發布前驗證](tutorials/verify-before-publish.md)
+- [Prompt Compression Guide｜提示詞壓縮指南](tutorials/prompt-compression-guide.md)
 
 ### Content and products｜內容同產品
 
@@ -59,6 +69,8 @@ Use the same reference image for identity consistency in every prompt. Keep the 
 - [Free Creator Tools｜免費工具清單](tutorials/free-creator-tools.md)
 - [AI Disclosure Checklist｜AI 標示檢查清單](tutorials/ai-disclosure-checklist.md)
 - [Write Your First Skill｜點樣寫一個 Skill](tutorials/write-your-first-skill.md) — with [example skill](tutorials/example-skill/SKILL.md)
+- [Content Calendar｜內容日曆](tutorials/content-calendar.md)
+- [Selling a Digital Product with Creem｜Creem 賣數碼產品](tutorials/creem-digital-product.md)
 
 ## Free skills｜免費 Skills
 
@@ -66,6 +78,9 @@ Use the same reference image for identity consistency in every prompt. Keep the 
 - [Book summary video workflow](skills/book-summary-video-workflow/SKILL.md) — original summary videos with timed images and verified subtitles
 - [Horror story episode](skills/horror-story-episode/SKILL.md) — original Cantonese horror episode bundle
 - [Shorts from long video](skills/shorts-from-long-video/SKILL.md) — vertical cuts without cropping
+- [Content calendar](skills/content-calendar/SKILL.md) — plan a series without burning out
+- [Link-in-bio setup](skills/link-in-bio-setup/SKILL.md) — one page, clear first button
+- [Verify media](skills/verify-media/SKILL.md) — frame-by-frame checks before publishing
 
 ## Free code tools｜免費工具
 
@@ -75,6 +90,8 @@ Stdlib-only Python, no install needed. Details: [tools/README.md](tools/README.m
 - [Prompt compressor](tools/prompt_compressor.py) — fit a prompt to a character budget, identity first
 - [Check links](tools/check_links.py) — verify links in your Markdown files
 - [Rename series](tools/rename_series.py) — batch-rename numbered series files
+- [Make contact sheet](tools/make_contact_sheet.py) — one sheet to eyeball a whole image set
+- [Word count](tools/word_count.py) — count words/characters for descriptions and prompts
 
 ## Get the full kit
 
