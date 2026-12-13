@@ -23,3 +23,8 @@ description: Turn a non-fiction book into an original summary video with narrati
 
 ## Shorts
 Cut one 50-second hook per book: 1080x1920, full 16:9 frame centred, blurred darkened top/bottom fill, burned-in subtitles.
+
+---
+
+Free and open-source skill from Akit — use it, adapt it, share it. Most skills should be free; we only charge where a packaged, practical product genuinely saves you work.
+All links: [linktr.ee/akitreads](https://linktr.ee/akitreads)
