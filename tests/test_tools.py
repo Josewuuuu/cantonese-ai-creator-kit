@@ -20,3 +20,11 @@ def test_rename_series():
         assert [os.path.basename(n) for _,n in plan]==["book07.mp4","book08.mp4"]
         assert apply_plan(plan)==2
         assert sorted(os.listdir(d))==["book07.mp4","book08.mp4","note.txt"]
+from check_links import extract_links, check_links
+def test_check_links_ok():
+    links=extract_links("[a](https://linktr.ee/akitreads) and https://github.com/Josewuuuu/cantonese-ai-creator-kit.")
+    assert links==["https://linktr.ee/akitreads","https://github.com/Josewuuuu/cantonese-ai-creator-kit"]
+    issues,_=check_links(links); assert issues==[]
+def test_check_links_placeholder():
+    issues,_=check_links(["https://example.com/x","https://nodot/path"])
+    assert any("placeholder" in i for i in issues) and any("bad host" in i for i in issues)
