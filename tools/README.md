@@ -65,3 +65,21 @@ hashtag count, bare URLs, over-long lines, title repetition.
 ```bash
 python3 tools/description_lint.py description.txt --title "My title"
 ```
+
+## Title linter
+Check a video title before publishing: mobile length, shouting caps,
+stacked punctuation, unbalanced brackets, topic-first openings.
+
+```bash
+python3 tools/title_lint.py "3 Morning Habits That Stop the Rush"
+python3 tools/title_lint.py --file titles.txt
+```
+
+## Backup manifest
+Record size + SHA-256 for every file in a folder, then verify a
+backup copy against it — prove the backup, do not trust it.
+
+```bash
+python3 tools/backup_manifest.py create videos/ -o manifest.json
+python3 tools/backup_manifest.py verify manifest.json --root /backup/videos
+```
