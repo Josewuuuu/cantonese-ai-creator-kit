@@ -124,3 +124,36 @@ def test_description_lint_flags_problems():
     assert any("00:00" in x for x in w) and any("at least 3" in x for x in w)
     assert any("hashtags" in x for x in w) and any("bare URL" in x for x in w)
     assert lint("") == ["description is empty"]
+
+from title_lint import lint as title_lint
+def test_title_lint_clean():
+    assert title_lint("3 Morning Habits That Stop the Rush") == []
+    assert title_lint("點解朝早總係趕？三個習慣幫到你") == []
+def test_title_lint_flags_problems():
+    w = title_lint("MY VIDEO ABOUT STUFF!!! (watch now")
+    assert any("CAPS" in x for x in w)
+    assert any("stacked" in x for x in w)
+    assert any("unbalanced" in x for x in w)
+    assert any("topic" in x for x in w)
+    assert title_lint("") == ["title is empty"]
+    assert any("truncated" in x for x in title_lint("word " * 20))
+
+from backup_manifest import build_manifest, verify_manifest
+def test_backup_manifest_roundtrip(tmp_path=None):
+    import tempfile, os
+    with tempfile.TemporaryDirectory() as d:
+        os.makedirs(os.path.join(d, "sub"))
+        open(os.path.join(d, "a.txt"), "w").write("hello")
+        open(os.path.join(d, "sub", "b.srt"), "w").write("cue")
+        entries = build_manifest(d)
+        assert sorted(entries) == ["a.txt", os.path.join("sub", "b.srt")]
+        assert verify_manifest(entries, d) == []
+def test_backup_manifest_detects_change_and_missing():
+    import tempfile, os
+    with tempfile.TemporaryDirectory() as d:
+        p = os.path.join(d, "a.txt"); open(p, "w").write("hello")
+        entries = build_manifest(d)
+        open(p, "w").write("HELLO")
+        assert any("CHANGED" in x for x in verify_manifest(entries, d))
+        os.remove(p)
+        assert verify_manifest(entries, d) == ["MISSING a.txt"]
