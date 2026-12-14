@@ -38,3 +38,22 @@ clamp to zero with a warning.
 ```bash
 python3 tools/srt_shift.py subs.srt --by 1.5 -o subs-shifted.srt
 ```
+
+## SRT to YouTube chapters
+Draft chapter timestamps from subtitles, or format and validate your
+own chapter titles (first chapter 00:00, at least 3, gaps of 10s+).
+
+```bash
+python3 tools/srt_to_chapters.py subs.srt --every 60
+python3 tools/srt_to_chapters.py subs.srt --markers chapters.txt
+```
+
+## SRT to plain-text transcript
+Turn finished subtitles into a readable transcript for descriptions or
+proofreading — no timestamps, cue numbers or markup.
+
+```bash
+python3 tools/srt_to_txt.py subs.srt
+python3 tools/srt_to_txt.py subs.srt --paragraph -o transcript.txt
+python3 tools/srt_to_txt.py subs.srt --timestamps
+```
