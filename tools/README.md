@@ -57,3 +57,11 @@ python3 tools/srt_to_txt.py subs.srt
 python3 tools/srt_to_txt.py subs.srt --paragraph -o transcript.txt
 python3 tools/srt_to_txt.py subs.srt --timestamps
 ```
+
+## Description linter
+Check a YouTube description before publishing: chapter validity,
+hashtag count, bare URLs, over-long lines, title repetition.
+
+```bash
+python3 tools/description_lint.py description.txt --title "My title"
+```
