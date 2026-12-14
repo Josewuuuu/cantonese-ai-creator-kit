@@ -42,6 +42,8 @@ Use the same reference image for identity consistency in every prompt. Keep the 
 - [Elegant evening prompts｜優雅晚裝](prompts/elegant-evening-prompts.md)
 - [Morning routine prompts｜晨早日常](prompts/morning-routine-prompts.md)
 - [Rainy-day indoor prompts｜落雨日室內](prompts/rainy-day-indoor-prompts.md)
+- [Market stall prompts｜街市同市集](prompts/market-stall-prompts.md)
+- [Garden and balcony prompts｜花園同露台](prompts/garden-balcony-prompts.md)
 
 ## Free tutorials｜免費教學
 
@@ -77,6 +79,10 @@ Use the same reference image for identity consistency in every prompt. Keep the 
 - [Shorts Captions That Stay Readable｜直片字幕點先睇得清](tutorials/shorts-captions-that-stay-readable.md)
 - [YouTube Description Template｜影片描述點寫](tutorials/youtube-description-template.md)
 - [Comment Replies That Build Community｜點回留言](tutorials/comment-reply-that-builds-community.md)
+- [A Title That Earns the Click｜標題點寫先有人撳](tutorials/title-that-earns-the-click.md)
+- [Reading the Retention Graph｜點睇留存曲線](tutorials/reading-the-retention-graph.md)
+- [Back Up Your Channel Files｜頻道檔案點備份](tutorials/back-up-your-channel-files.md)
+- [A Pinned Comment That Works｜置頂留言點寫](tutorials/pinned-comment-that-works.md)
 
 ### Content and products｜內容同產品
 
@@ -105,6 +111,8 @@ Every skill in this repo is free and open source — use it, adapt it, share it.
 - [Make webpage](skills/make-webpage/SKILL.md) — simple page workflow
 - [Export checklist](skills/export-checklist/SKILL.md) — verify the exported file before upload
 - [Description writer](skills/description-writer/SKILL.md) — promise-first descriptions, linted
+- [Title writer](skills/title-writer/SKILL.md) — promise-first titles, paired with the cover
+- [Archive backup](skills/archive-backup/SKILL.md) — 3-2-1 copies, checksum-verified before deleting
 
 ## Free code tools｜免費工具
 
@@ -120,6 +128,8 @@ Stdlib-only Python, no install needed. Details: [tools/README.md](tools/README.m
 - [SRT shifter](tools/srt_shift.py) — shift all subtitle cues by a fixed offset
 - [SRT to transcript](tools/srt_to_txt.py) — plain-text transcript from subtitles
 - [Description linter](tools/description_lint.py) — chapters, hashtags and bare-URL checks
+- [Title linter](tools/title_lint.py) — length, caps and punctuation checks for titles
+- [Backup manifest](tools/backup_manifest.py) — checksum manifest to prove a backup copy
 
 ## Get the practical kit
 
