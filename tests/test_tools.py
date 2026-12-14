@@ -109,3 +109,18 @@ def test_srt_to_txt_paragraphs_split_on_gap():
            "3\n00:00:10,000 --> 00:00:12,000\nNew topic.\n")
     paras = to_paragraphs(txt_cues(srt), gap=2.0)
     assert paras == ["One. Two.", "New topic."]
+from description_lint import lint, chapter_seconds
+def test_description_lint_clean():
+    text = ("Three small habits that make mornings calmer, each under five minutes.\n"
+            "00:00 Why mornings feel rushed\n01:20 Habit one: lay it out tonight\n"
+            "03:40 Habit two: one small win first\n"
+            "Playlist: https://example.com/list\n#habits #cantonese\n")
+    assert lint(text, title="Calmer Mornings") == []
+    assert chapter_seconds("1:02:03") == 3723 and chapter_seconds("01:23") == 83
+def test_description_lint_flags_problems():
+    text = "My Title\n00:05 Start\nhttps://example.com\n#a #b #c #d\n"
+    w = lint(text, title="My Title")
+    assert any("repeats the title" in x for x in w)
+    assert any("00:00" in x for x in w) and any("at least 3" in x for x in w)
+    assert any("hashtags" in x for x in w) and any("bare URL" in x for x in w)
+    assert lint("") == ["description is empty"]
