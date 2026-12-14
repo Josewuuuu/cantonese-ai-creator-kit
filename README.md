@@ -38,6 +38,9 @@ Use the same reference image for identity consistency in every prompt. Keep the 
 - [Seaside prompts｜海邊](prompts/seaside-prompts.md)
 - [Home prompts｜屋企日常](prompts/home-prompts.md)
 - [Travel prompts｜旅行](prompts/travel-prompts.md)
+- [Library and study prompts｜圖書館同自修室](prompts/library-study-prompts.md)
+- [Elegant evening prompts｜優雅晚裝](prompts/elegant-evening-prompts.md)
+- [Morning routine prompts｜晨早日常](prompts/morning-routine-prompts.md)
 
 ## Free tutorials｜免費教學
 
@@ -63,6 +66,14 @@ Use the same reference image for identity consistency in every prompt. Keep the 
 - [Analytics in Your First Week｜第一個星期點睇數據](tutorials/analytics-first-week.md)
 - [Verify Before Publish｜發布前驗證](tutorials/verify-before-publish.md)
 - [Prompt Compression Guide｜提示詞壓縮指南](tutorials/prompt-compression-guide.md)
+- [YouTube Chapters From Your SRT｜用字幕檔做章節時間](tutorials/youtube-chapters-from-srt.md)
+- [The First 30 Seconds｜頭30秒點留住觀眾](tutorials/hook-first-30-seconds.md)
+- [Cut a Video Step by Step｜逐步剪片](tutorials/cut-video-step-by-step.md)
+- [Make an AI Video Step by Step｜逐步做AI片](tutorials/make-ai-video-step-by-step.md)
+- [Voice Cleanup｜聲音清理](tutorials/voice-cleanup.md)
+- [Colour and Skin｜顏色同皮膚](tutorials/color-and-skin.md)
+- [Export Settings for YouTube｜上載前點輸出](tutorials/export-settings-for-youtube.md)
+- [Shorts Captions That Stay Readable｜直片字幕點先睇得清](tutorials/shorts-captions-that-stay-readable.md)
 
 ### Content and products｜內容同產品
 
@@ -85,6 +96,11 @@ Every skill in this repo is free and open source — use it, adapt it, share it.
 - [Content calendar](skills/content-calendar/SKILL.md) — plan a series without burning out
 - [Link-in-bio setup](skills/link-in-bio-setup/SKILL.md) — one page, clear first button
 - [Verify media](skills/verify-media/SKILL.md) — frame-by-frame checks before publishing
+- [YouTube chapters](skills/youtube-chapters/SKILL.md) — verified chapter timestamps from your SRT
+- [Voiceover](skills/voiceover/SKILL.md) — narration workflow
+- [Cut video](skills/cut-video/SKILL.md) — practical editing workflow
+- [Make webpage](skills/make-webpage/SKILL.md) — simple page workflow
+- [Export checklist](skills/export-checklist/SKILL.md) — verify the exported file before upload
 
 ## Free code tools｜免費工具
 
@@ -96,6 +112,9 @@ Stdlib-only Python, no install needed. Details: [tools/README.md](tools/README.m
 - [Rename series](tools/rename_series.py) — batch-rename numbered series files
 - [Make contact sheet](tools/make_contact_sheet.py) — one sheet to eyeball a whole image set
 - [Word count](tools/word_count.py) — count words/characters for descriptions and prompts
+- [SRT to chapters](tools/srt_to_chapters.py) — draft and validate YouTube chapter timestamps
+- [SRT shifter](tools/srt_shift.py) — shift all subtitle cues by a fixed offset
+- [SRT to transcript](tools/srt_to_txt.py) — plain-text transcript from subtitles
 
 ## Get the practical kit
 
