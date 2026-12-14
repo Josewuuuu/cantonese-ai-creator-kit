@@ -41,6 +41,7 @@ Use the same reference image for identity consistency in every prompt. Keep the 
 - [Library and study prompts｜圖書館同自修室](prompts/library-study-prompts.md)
 - [Elegant evening prompts｜優雅晚裝](prompts/elegant-evening-prompts.md)
 - [Morning routine prompts｜晨早日常](prompts/morning-routine-prompts.md)
+- [Rainy-day indoor prompts｜落雨日室內](prompts/rainy-day-indoor-prompts.md)
 
 ## Free tutorials｜免費教學
 
@@ -74,6 +75,8 @@ Use the same reference image for identity consistency in every prompt. Keep the 
 - [Colour and Skin｜顏色同皮膚](tutorials/color-and-skin.md)
 - [Export Settings for YouTube｜上載前點輸出](tutorials/export-settings-for-youtube.md)
 - [Shorts Captions That Stay Readable｜直片字幕點先睇得清](tutorials/shorts-captions-that-stay-readable.md)
+- [YouTube Description Template｜影片描述點寫](tutorials/youtube-description-template.md)
+- [Comment Replies That Build Community｜點回留言](tutorials/comment-reply-that-builds-community.md)
 
 ### Content and products｜內容同產品
 
@@ -101,6 +104,7 @@ Every skill in this repo is free and open source — use it, adapt it, share it.
 - [Cut video](skills/cut-video/SKILL.md) — practical editing workflow
 - [Make webpage](skills/make-webpage/SKILL.md) — simple page workflow
 - [Export checklist](skills/export-checklist/SKILL.md) — verify the exported file before upload
+- [Description writer](skills/description-writer/SKILL.md) — promise-first descriptions, linted
 
 ## Free code tools｜免費工具
 
@@ -115,6 +119,7 @@ Stdlib-only Python, no install needed. Details: [tools/README.md](tools/README.m
 - [SRT to chapters](tools/srt_to_chapters.py) — draft and validate YouTube chapter timestamps
 - [SRT shifter](tools/srt_shift.py) — shift all subtitle cues by a fixed offset
 - [SRT to transcript](tools/srt_to_txt.py) — plain-text transcript from subtitles
+- [Description linter](tools/description_lint.py) — chapters, hashtags and bare-URL checks
 
 ## Get the practical kit
 
