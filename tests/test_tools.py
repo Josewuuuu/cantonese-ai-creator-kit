@@ -73,3 +73,39 @@ def test_srt_shift_clamps_negative():
     out, clamped = shift_srt(srt, -1.0)
     assert "00:00:00,000 --> 00:00:00,000" in out and clamped == 1
     assert "Hi" in out  # body text untouched
+from srt_to_chapters import (parse_srt_cues, format_timestamp, clean_title,
+                             auto_chapters, parse_markers, validate_chapters, render)
+def test_chapters_format_timestamp():
+    assert format_timestamp(0) == "00:00"
+    assert format_timestamp(83) == "01:23"
+    assert format_timestamp(3723) == "1:02:03"
+def test_chapters_auto_from_srt():
+    srt = ("1\n00:00:00,000 --> 00:00:03,000\nOpening line here\n\n"
+           "2\n00:01:05,000 --> 00:01:08,000\nThe first mistake explained\n\n"
+           "3\n00:02:10,000 --> 00:02:13,000\nThe fix step by step\n")
+    chapters = auto_chapters(parse_srt_cues(srt), every=60)
+    assert chapters[0][0] == 0 and len(chapters) == 3
+    assert render(chapters).splitlines()[1].startswith("01:05 ")
+    assert validate_chapters(chapters) == []
+def test_chapters_markers_and_validation():
+    chapters = parse_markers("00:00 Opening\n01:23 The mistake\n125 The fix\n")
+    assert chapters == [(0, "Opening"), (83, "The mistake"), (125, "The fix")]
+    assert validate_chapters([(5, "Late"), (8, "Too soon")]) != []
+    assert any("at least 3" in w for w in validate_chapters([(0, "Only")]))
+def test_chapters_clean_title():
+    assert clean_title("<i>Hello</i>   world.") == "Hello world"
+    assert len(clean_title("word " * 30)) <= 41
+from srt_to_txt import parse_srt_cues as txt_cues, to_lines, to_paragraphs, format_mmss
+def test_srt_to_txt_lines_and_timestamps():
+    srt = ("1\n00:00:01,000 --> 00:00:03,000\n<i>Hello</i> world\n\n"
+           "2\n00:01:05,000 --> 00:01:08,000\nSecond line\n")
+    cues = txt_cues(srt)
+    assert to_lines(cues) == ["Hello world", "Second line"]
+    assert to_lines(cues, timestamps=True)[1] == "[01:05] Second line"
+    assert format_mmss(3723) == "62:03"
+def test_srt_to_txt_paragraphs_split_on_gap():
+    srt = ("1\n00:00:00,000 --> 00:00:02,000\nOne.\n\n"
+           "2\n00:00:02,500 --> 00:00:04,000\nTwo.\n\n"
+           "3\n00:00:10,000 --> 00:00:12,000\nNew topic.\n")
+    paras = to_paragraphs(txt_cues(srt), gap=2.0)
+    assert paras == ["One. Two.", "New topic."]
