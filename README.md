@@ -135,16 +135,16 @@ Stdlib-only Python, no install needed. Details: [tools/README.md](tools/README.m
 
 The prompts, tutorials and skills above stay free. Only the packaged Cantonese AI Creator Kit — positioning templates, video editing checklists and the identity-lock workflow bundled to save you setup time — is **US$2.99**.
 
-**[Buy the practical kit](https://akit.gumroad.com/l/cantonese-ai-creator-kit)**
+**[Buy the practical kit](https://wingkeywu.gumroad.com/l/cantonese-ai-creator-kit)**
 
-Purchase link: https://akit.gumroad.com/l/cantonese-ai-creator-kit
+Purchase link: https://wingkeywu.gumroad.com/l/cantonese-ai-creator-kit
 
 ## More from Akit
 
-- **AI Portrait Consistency Skill (packaged) — US$2.99**: the public skill above is free and open source; the paid package only adds bundled prompt templates and the frame-by-frame verification checklist for convenience. https://akit.gumroad.com/l/ai-portrait-consistency-skill
-- **All links**: https://linktr.ee/akitreads
+- **AI Portrait Consistency Skill (packaged) — US$2.99**: the public skill above is free and open source; the paid package only adds bundled prompt templates and the frame-by-frame verification checklist for convenience. https://wingkeywu.gumroad.com/l/ai-portrait-consistency-skill
+- **All links**: https://linktr.ee/akitstory
 - **Beacons**: https://beacons.ai/akitstory
-- **Akit Reads on YouTube** (English book summaries): https://www.youtube.com/@AkitReads
+- **Akit Reads on YouTube** (English book summaries): https://www.youtube.com/@akitstory
 
 ## AI-generated imagery disclosure
 
