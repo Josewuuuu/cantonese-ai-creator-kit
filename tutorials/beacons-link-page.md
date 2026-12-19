@@ -18,7 +18,7 @@ once, mirror the important links, then leave it alone.
 
 1. Free sample first — the reason a stranger clicked.
 2. Paid products with the price in the title: "Cantonese AI Creator Kit —
-   US$2.99". No surprise at checkout.
+   US$3.99". No surprise at checkout.
 3. Main channel (YouTube).
 4. The other link page — yes, link them to each other.
 
