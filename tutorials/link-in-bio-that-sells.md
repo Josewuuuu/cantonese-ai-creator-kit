@@ -12,7 +12,7 @@ Put links in this order, top to bottom:
 1. **Free sample first.** People click free things. A free prompt, a free
    checklist, a free first episode. This is your proof you are real.
 2. **Paid product second.** One product, one price, no maze. If you have
-   two, list both with prices in the title, e.g. `Creator Kit — US$2.99`.
+   two, list both with prices in the title, e.g. `Creator Kit — US$3.99`.
 3. **Your main channel.** The place you post most (YouTube, Threads).
 4. **Portfolio / proof.** Behance, GitHub, a playlist of your best work.
 5. **Everything else last.** Extra channels, old projects, contact.
@@ -22,7 +22,7 @@ More than 7–9 links and people stop choosing. Cut ruthlessly.
 ## Titles that get clicked
 
 - Say what it is and what it costs: `Free Sample Prompts`,
-  `AI Portrait Consistency Skill — US$2.99`.
+  `AI Portrait Consistency Skill — US$3.99`.
 - No mystery titles. `Click here` and `My shop` tell nobody anything.
 - Keep one language per title, or bilingual if your audience is bilingual.
 
@@ -31,7 +31,7 @@ More than 7–9 links and people stop choosing. Cut ruthlessly.
 Use the same face/avatar and the same handle on every platform. When a
 viewer sees your video, then your link page, then your shop, it should
 feel like one person, not three strangers. Consistency is trust, and
-trust is what makes a US$2.99 button get pressed.
+trust is what makes a US$3.99 button get pressed.
 
 ## Where the money actually happens
 
@@ -64,6 +64,6 @@ buyers income you cannot guarantee.
 ---
 
 Free tutorial from Akit. Want the full prompt set and identity-lock templates?
-[Cantonese AI Creator Kit — US$2.99](https://akit.gumroad.com/l/cantonese-ai-creator-kit) ·
-[AI Portrait Consistency Skill — US$2.99](https://akit.gumroad.com/l/ai-portrait-consistency-skill) ·
+[Cantonese AI Creator Kit — US$3.99](https://wingkeywu.gumroad.com/l/cantonese-ai-creator-kit) ·
+[AI Portrait Consistency Skill — US$3.99](https://wingkeywu.gumroad.com/l/ai-portrait-consistency-skill) ·
 All links: [linktr.ee/akitreads](https://linktr.ee/akitreads)
