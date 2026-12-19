@@ -63,6 +63,6 @@ the entry price.
 ---
 
 Free tutorial from Akit. Want the full prompt set and identity-lock templates?
-[Cantonese AI Creator Kit — US$2.99](https://akit.gumroad.com/l/cantonese-ai-creator-kit) ·
-[AI Portrait Consistency Skill — US$2.99](https://akit.gumroad.com/l/ai-portrait-consistency-skill) ·
+[Cantonese AI Creator Kit — US$3.99](https://wingkeywu.gumroad.com/l/cantonese-ai-creator-kit) ·
+[AI Portrait Consistency Skill — US$3.99](https://wingkeywu.gumroad.com/l/ai-portrait-consistency-skill) ·
 All links: [linktr.ee/akitreads](https://linktr.ee/akitreads)
